@@ -24,5 +24,14 @@
 | `L3` | `s05f24 s01f28 s01f32 s04f20 s02f32 s02f24` | TC | TD | TA | *(điền sau T2)* |
 | `L4` | `s04f12 s03f52 s04f32 s03f00 s02f00 s01f36` | TD | TA | TB | *(điền sau T2)* |
 
-## Nhật ký thay đổi vòng 2
-- *(Sẽ cập nhật sau khi có Đơn đổi yêu cầu và chạy `session.py --round 2` ra `ket-qua/schedule_r2.csv`)*
+## Nhật ký thay đổi vòng 2 (`ket-qua/schedule_r2.csv`)
+
+- Đã chạy `python scripts/session.py local/frames.txt TA TB TC TD --round 2 --out ket-qua/schedule_r2.csv` (giữ nguyên tác giả và 6 frame, đổi chỗ `K1 ↔ K2`, SHA256 giữ nguyên `b356d5603f36d378a31460f58e7a3060ce97ccc1289991a88719be90ba765452`).
+- Áp dụng `ket-qua/guideline_v1.md` (theo `ĐX-01`, `ĐX-02`, `ĐX-03` đã duyệt) và dùng `ket-qua/checks.py` (7 luật) làm cổng QC trước khi chuyền mỗi lượt.
+
+| Phần việc | 6 frame được giao | T | K1 vòng 2 | K2 vòng 2 |
+| --- | --- | --- | --- | --- |
+| `L1` | `s03f12 s01f52 s04f00 s02f28 s04f08 s01f56` | TA | TC | TB |
+| `L2` | `s05f16 s04f44 s01f16 s04f52 s01f08 s05f04` | TB | TD | TC |
+| `L3` | `s05f24 s01f28 s01f32 s04f20 s02f32 s02f24` | TC | TA | TD |
+| `L4` | `s04f12 s03f52 s04f32 s03f00 s02f00 s01f36` | TD | TB | TA |
