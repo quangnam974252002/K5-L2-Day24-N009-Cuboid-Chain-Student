@@ -1,0 +1,5 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s04f00,F-01,da_quet_khong_co_E5,NONE,0.0,NONE,dat,R-N009-02,"Da quet toan bo frame s04f00 (17 hop trong 50m), khong phat hien vat thieu E5 <=30m hay 30-50m",TD,TD,Khong con vat bo sot trong pham vi 50m
+L2,s05f16,F-02,da_quet_khong_co_E5,NONE,0.0,NONE,dat,R-N009-02,"Da quet toan bo frame s05f16 (13 hop trong 50m), khong phat hien vat thieu E5 <=30m hay 30-50m",TD,TD,Khong con vat bo sot trong pham vi 50m
+L3,s04f20,F-03,da_quet_khong_co_E5,NONE,0.0,NONE,dat,R-N009-02,"Da quet toan bo frame s04f20 (23 hop trong 50m), khong phat hien vat thieu E5 <=30m hay 30-50m",TD,TD,Khong con vat bo sot trong pham vi 50m
+L4,s03f00,F-04,da_quet_khong_co_E5,NONE,0.0,NONE,dat,R-N009-02,"Da quet toan bo frame s03f00 (11 hop trong 50m), khong phat hien vat thieu E5 <=30m hay 30-50m",TD,TD,Khong con vat bo sot trong pham vi 50m

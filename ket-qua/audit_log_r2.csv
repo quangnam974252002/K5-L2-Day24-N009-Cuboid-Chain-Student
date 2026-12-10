@@ -1,0 +1,35 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s01f52,6511,Car,TA,TC,2,E3,chinh,co,T,"K1 siet kich thuoc theo R_SIZE_STRICT (DX-02): l=3.77->3.77, w=1.61->1.65, h=1.36->1.36m",co
+2,L1,s01f52,6514,Cyclist,TA,TC,2,E6,chinh,co,PL,"K1 xoa hop ma tam xa theo cong R_FAR_SPARSE (dist=31.0m, n=36)",co
+2,L1,s01f52,6509,Car,TA,TB,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=+0.21m -> 0.00m),khong
+2,L1,s01f56,6519,Car,TA,TB,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=+0.22m -> 0.00m),khong
+2,L1,s02f28,6536,Car,TA,TB,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=+0.23m -> 0.00m),khong
+2,L1,s04f00,6561,Car,TA,TB,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=+0.21m -> 0.00m),khong
+2,L1,s04f08,6581,Car,TA,TB,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=+0.20m -> 0.00m),khong
+2,L1,s04f08,6602,Truck,TA,TB,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=+0.20m -> 0.00m),khong
+2,L1,s04f08,6604,Car,TA,TB,3,E6,nhe,khong,PL,"Giu hop o 32.9m (47 diem >=40, xac minh cum diem ro vat that)",co
+2,L2,s01f08,424,Car,TB,TD,2,E3,chinh,co,T,"K1 siet kich thuoc theo R_SIZE_STRICT (DX-02): l=4.59->4.59, w=2.33->2.16, h=2.24->2.16m",co
+2,L2,s01f16,391,Car,TB,TC,3,E6,nhe,khong,PL,"Giu hop o 32.9m (48 diem >=40, xac minh cum diem ro vat that)",co
+2,L2,s04f44,385,Car,TB,TC,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=+0.21m -> 0.00m),khong
+2,L2,s04f52,377,Car,TB,TC,3,E6,nhe,khong,PL,"Giu hop o 49.3m (50 diem >=40, xac minh cum diem ro vat that)",co
+2,L2,s05f16,307,Car,TB,TC,3,E6,nhe,khong,PL,"Giu hop o 42.3m (47 diem >=40, xac minh cum diem ro vat that)",co
+2,L3,s01f28,2824,Car,TC,TA,2,E3,chinh,co,T,"K1 siet kich thuoc theo R_SIZE_STRICT (DX-02): l=6.02->5.49, w=2.16->2.16, h=2.08->2.08m",co
+2,L3,s01f28,2833,Car,TC,TA,2,E6,chinh,co,PL,"K1 xoa hop ma tam xa theo cong R_FAR_SPARSE (dist=44.9m, n=32)",co
+2,L3,s02f24,2852,Car,TC,TA,2,E6,chinh,co,PL,"K1 xoa hop ma tam xa theo cong R_FAR_SPARSE (dist=34.9m, n=31)",co
+2,L3,s01f28,2827,Car,TC,TD,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=+0.20m -> 0.00m),khong
+2,L3,s01f28,2829,Car,TC,TD,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=-0.22m -> 0.00m),khong
+2,L3,s01f28,2834,Car,TC,TD,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=+0.23m -> 0.00m),khong
+2,L3,s01f32,2842,Car,TC,TD,3,E6,nhe,khong,PL,"Giu hop o 45.5m (52 diem >=40, xac minh cum diem ro vat that)",co
+2,L3,s02f24,2845,Car,TC,TD,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=+0.23m -> 0.00m),khong
+2,L3,s02f24,2846,Car,TC,TD,3,E6,nhe,khong,PL,"Giu hop o 41.5m (46 diem >=40, xac minh cum diem ro vat that)",co
+2,L3,s02f32,2861,Car,TC,TD,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=+0.22m -> 0.00m),khong
+2,L3,s04f20,2867,Car,TC,TD,3,E6,nhe,khong,PL,"Giu hop o 23.5m (53 diem >=40, xac minh cum diem ro vat that)",co
+2,L3,s04f20,2868,Car,TC,TD,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=-0.23m -> 0.00m),khong
+2,L3,s05f24,2892,Car,TC,TD,3,E6,nhe,khong,PL,"Giu hop o 45.8m (46 diem >=40, xac minh cum diem ro vat that)",co
+2,L4,s01f36,17190,Pedestrian,TD,TB,2,E3,chinh,co,T,"K1 siet kich thuoc theo R_SIZE_STRICT (DX-02): l=0.99->0.92, w=0.69->0.69, h=1.82->1.82m",co
+2,L4,s02f00,17232,Car,TD,TB,2,E6,chinh,co,PL,"K1 xoa hop ma tam xa theo cong R_FAR_SPARSE (dist=40.6m, n=38)",co
+2,L4,s02f00,17218,Car,TD,TA,3,E6,nhe,khong,PL,"Giu hop o 16.4m (130 diem >=40, xac minh cum diem ro vat that)",co
+2,L4,s03f00,17254,Car,TD,TA,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=+0.20m -> 0.00m),khong
+2,L4,s04f12,17302,Car,TD,TA,3,E6,nhe,khong,PL,"Giu hop o 41.3m (51 diem >=40, xac minh cum diem ro vat that)",co
+2,L4,s04f12,17307,Car,TD,TA,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=+0.23m -> 0.00m),khong
+2,L4,s04f32,17331,Car,TD,TA,3,E2,chinh,co,T,K2 tinh chinh day z ve <=0.20m theo muc tieu Gold (dz=+0.23m -> 0.00m),khong
