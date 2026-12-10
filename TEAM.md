@@ -7,17 +7,16 @@ Dùng bí danh hoặc mã vai. Điền lịch theo từng vòng. T là tác gi�
 
 | Phần việc | T | K1 vòng 1 | K2 vòng 1 | K1 vòng 2 | K2 vòng 2 |
 | --- | --- | --- | --- | --- | --- |
-| L1 | | | | | |
-| L2 | | | | | |
-| L3 | | | | | |
-| L4 | | | | | |
-| L5 nếu có | | | | | |
+| L1 | TA | TB | TC | TC | TB |
+| L2 | TB | TC | TD | TD | TC |
+| L3 | TC | TD | TA | TA | TD |
+| L4 | TD | TA | TB | TB | TA |
 
 | Trách nhiệm | Thành viên |
 | --- | --- |
-| Guideline và mã lỗi | Đào Vũ Ngọc Anh |
-| Gom audit và snapshot | Trần Đức Hải |
-| Sprint script | Nguyễn Sơn Tùng |
-| Nghiệm thu QC 5 | Phạm Quang Nam |
+| Guideline và mã lỗi | Đào Vũ Ngọc Anh (TA) |
+| Gom audit và snapshot | Trần Đức Hải (TB) |
+| Sprint script | Nguyễn Sơn Tùng (TC) |
+| Nghiệm thu QC 5 | Phạm Quang Nam (TD) |
 
 Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở vòng 2. Đưa phần tự đánh giá và số liệu vào báo cáo riêng của nhóm.
