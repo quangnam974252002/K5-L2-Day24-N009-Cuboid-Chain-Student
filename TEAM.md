@@ -15,9 +15,9 @@ Dùng bí danh hoặc mã vai. Điền lịch theo từng vòng. T là tác gi�
 
 | Trách nhiệm | Thành viên |
 | --- | --- |
-| Guideline và mã lỗi | |
-| Gom audit và snapshot | |
-| Sprint script | |
-| Nghiệm thu QC 5 | |
+| Guideline và mã lỗi | Đào Vũ Ngọc Anh |
+| Gom audit và snapshot | Trần Đức Hải |
+| Sprint script | Nguyễn Sơn Tùng |
+| Nghiệm thu QC 5 | Phạm Quang Nam |
 
 Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở vòng 2. Đưa phần tự đánh giá và số liệu vào báo cáo riêng của nhóm.
