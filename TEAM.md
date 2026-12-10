@@ -1,7 +1,7 @@
 # TEAM · Day 24
 
-- Mã nhóm:
-- Lớp:
+- Mã nhóm: N009
+- Lớp: Chuyên sâu A
 
 Dùng bí danh hoặc mã vai. Điền lịch theo từng vòng. T là tác giả, K1 và K2 là hai người kiểm khác nhau.
 
